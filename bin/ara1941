@@ -1,0 +1,5 @@
+#!/bin/sh
+# ara1941 Community Supported Agriculture Box Planner — TypeScript on Node 22+ (type stripping), zero dependencies.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
