@@ -1,0 +1,17 @@
+{
+  "name": "ara1941-csa-box-planner",
+  "version": "1.0.0",
+  "description": "Community Supported Agriculture Box Planner: Turn this week's CSA box into a menu before the greens wilt. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
